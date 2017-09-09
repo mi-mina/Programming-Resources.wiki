@@ -12,3 +12,7 @@
 ### Articles
 * [An introduction to OSC](http://www.linuxjournal.com/content/introduction-osc)
 * [Microservices](https://martinfowler.com/articles/microservices.html)
+#### Javascript.
+##### Modularity
+* [History and Background of JavaScript Module Loaders](https://appendto.com/2016/06/the-short-history-of-javascript-module-loaders/)
+* [Writing Modular JavaScript With AMD, CommonJS & ES Harmony](https://addyosmani.com/writing-modular-js/)
