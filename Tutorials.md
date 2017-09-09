@@ -1,1 +1,4 @@
 * [Web Fundamentals](https://developers.google.com/web/fundamentals/). Google
+* [25 React projects](http://sean-smith.me/assets/portfolio/25-react-projects/index.html)
+* [Playing with React and D3](https://github.com/freddyrangel/playing-with-react-and-d3)
+* [Integrating D3.js visualizations in a React app](http://nicolashery.com/integrating-d3js-visualizations-in-a-react-app/)
