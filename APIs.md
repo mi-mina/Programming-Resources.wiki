@@ -2,3 +2,5 @@
 * [Programmable Web](https://www.programmableweb.com/apis/directory)
 * [Color Lovers](http://www.colourlovers.com/api)
 * [Mapquest](https://developer.mapquest.com/)
+* [ip API](http://ip-api.com/json)
+* [Wikipedia API](https://en.wikipedia.org/w/api.php)
