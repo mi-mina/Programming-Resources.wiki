@@ -4,3 +4,7 @@
 ### Maths
 
 * [Maths](https://www.khanacademy.org/math). Kahn Academy
+
+### Algorithms
+
+* [Algorithms](https://www.coursera.org/specializations/algorithms). Coursera.
