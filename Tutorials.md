@@ -4,3 +4,4 @@
 * [Integrating D3.js visualizations in a React app](http://nicolashery.com/integrating-d3js-visualizations-in-a-react-app/)
 * [How to convert Shapefiles to GeoJSON maps for use on GitHub (and why you should)](https://ben.balter.com/2013/06/26/how-to-convert-shapefiles-to-geojson-for-use-on-github/)
 * [Alberto Cairo's Tutorials](http://www.thefunctionalart.com/p/instructors-guide.html). Excel, Illustrator, QGis
+* [svg and canvas mashed together to make this map](https://roadtolarissa.com/hurricane/)
