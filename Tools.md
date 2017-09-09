@@ -6,3 +6,4 @@
 
 ### Colors
 * [Colour Lovers](http://www.colourlovers.com/)
+* [Color Brewer](http://colorbrewer2.org/)
