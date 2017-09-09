@@ -7,5 +7,5 @@
 * [People](https://github.com/mi-mina/Programming-Resources/wiki/People)
 * [Libraries](https://github.com/mi-mina/Programming-Resources/wiki/Libraries)
 * [Code examples](https://github.com/mi-mina/Programming-Resources/wiki/Code-examples)
-* [Visualizaitons]
+* [Visualizations](https://github.com/mi-mina/Programming-Resources/wiki/Visualizations)
 
