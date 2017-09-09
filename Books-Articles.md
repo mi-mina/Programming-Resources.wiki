@@ -2,6 +2,7 @@ Structure and Interpretation of Computer Programs
 
 Tools for Thoughts
 
+[AI: Deep learning](http://www.deeplearningbook.org/). MIT Press Book
 ***
 
 [Tesis: Visualizing Cultural Data](http://researchonline.rca.ac.uk/1774/1/kräutli_florian_thesis_phd_2016.pdf)
