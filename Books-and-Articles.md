@@ -15,6 +15,7 @@
 #### Javascript.
 * [A Map To Modern JavaScript Development (2017)](https://hackernoon.com/a-map-to-modern-javascript-development-2017-16d9eb86309c)
 * [You might not need JQuery](http://youmightnotneedjquery.com/)
+* [Glossary of Modern JavaScript Concepts: Part 1](https://auth0.com/blog/glossary-of-modern-javascript-concepts/?utm_source=medium&utm_medium=sc&utm_campaign=glossary_javascript#)
 ##### Modularity
 * [History and Background of JavaScript Module Loaders](https://appendto.com/2016/06/the-short-history-of-javascript-module-loaders/)
 * [Writing Modular JavaScript With AMD, CommonJS & ES Harmony](https://addyosmani.com/writing-modular-js/)
