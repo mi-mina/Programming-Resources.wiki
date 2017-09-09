@@ -4,6 +4,7 @@
 * [AI: Deep learning](http://www.deeplearningbook.org/). MIT Press Book
 * [Neuronal Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)
 * [Notes on Artificial Intelligence](http://frnsys.com/ai_notes/)
+* The Functional Art book. Alberto Cairo
 ***
 ### Thesis
 * [Visualizing Cultural Data](http://researchonline.rca.ac.uk/1774/1/kräutli_florian_thesis_phd_2016.pdf)
