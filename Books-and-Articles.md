@@ -18,6 +18,7 @@
 * [Glossary of Modern JavaScript Concepts: Part 1](https://auth0.com/blog/glossary-of-modern-javascript-concepts/?utm_source=medium&utm_medium=sc&utm_campaign=glossary_javascript#)
 * [Clean Code Guide](https://github.com/ryanmcdermott/clean-code-javascript)
 * [You might not need JQuery](http://youmightnotneedjquery.com/)
+* [Understanding Express.js](http://evanhahn.com/understanding-express/)
 ##### Modularity
 * [History and Background of JavaScript Module Loaders](https://appendto.com/2016/06/the-short-history-of-javascript-module-loaders/)
 * [Writing Modular JavaScript With AMD, CommonJS & ES Harmony](https://addyosmani.com/writing-modular-js/)
