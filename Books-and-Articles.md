@@ -16,3 +16,5 @@
 ##### Modularity
 * [History and Background of JavaScript Module Loaders](https://appendto.com/2016/06/the-short-history-of-javascript-module-loaders/)
 * [Writing Modular JavaScript With AMD, CommonJS & ES Harmony](https://addyosmani.com/writing-modular-js/)
+* [ECMAScript 6 modules: the final syntax](http://2ality.com/2014/09/es6-modules-final.html)
+* [JavaScript Module Systems Showdown: CommonJS vs AMD vs ES2015](https://auth0.com/blog/javascript-module-systems-showdown/)
