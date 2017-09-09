@@ -26,6 +26,6 @@
 * [JavaScript Module Systems Showdown: CommonJS vs AMD vs ES2015](https://auth0.com/blog/javascript-module-systems-showdown/)
 
 #### Visualization
-
+* [Perceptual Edge](http://www.perceptualedge.com/library.php). Stephen Few Articles
 ##### Maps
 * [Mapschool](http://mapschool.io/). A free introduction to geo
