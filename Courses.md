@@ -7,4 +7,5 @@
 
 ### Algorithms
 
-* [Algorithms](https://www.coursera.org/specializations/algorithms). Coursera.
+* [Algorithms](https://www.coursera.org/specializations/algorithms). Coursera
+* [Skiena's Algorithms Lectures](http://www3.cs.stonybrook.edu/~algorith/video-lectures/)
