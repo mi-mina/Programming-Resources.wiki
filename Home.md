@@ -2,6 +2,7 @@
 * [Videos](https://github.com/mi-mina/Programming-Resources/wiki/Videos)
 * [Courses](https://github.com/mi-mina/Programming-Resources/wiki/Courses)
 * [Tools](https://github.com/mi-mina/Programming-Resources/wiki/Tools)
+* [Tutorials](https://github.com/mi-mina/Programming-Resources/wiki/Tutorials)
 * [APIs](http://www.colourlovers.com/api)
 * [People]()
 * Libraries
