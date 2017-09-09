@@ -15,7 +15,6 @@
 * [Microservices](https://martinfowler.com/articles/microservices.html)
 #### Javascript.
 * [Generative Art with Node.js and Canvas](https://mattdesl.svbtle.com/generative-art-with-nodejs-and-canvas). Matt Deslauriers
-
 * [Glossary of Modern JavaScript Concepts: Part 1](https://auth0.com/blog/glossary-of-modern-javascript-concepts/?utm_source=medium&utm_medium=sc&utm_campaign=glossary_javascript#)
 * [Clean Code Guide](https://github.com/ryanmcdermott/clean-code-javascript)
 * [You might not need JQuery](http://youmightnotneedjquery.com/)
