@@ -5,6 +5,7 @@
 * [JavaScript Testing](https://www.udacity.com/course/javascript-testing--ud549). Udacity
 * [Web tooling and automation](https://www.udacity.com/course/web-tooling-automation--ud892). Udacity
 * [Client-Server Communication](https://www.udacity.com/course/client-server-communication--ud897). Udacity
+* [Responsive Web Design Fundamentals](https://www.udacity.com/course/responsive-web-design-fundamentals--ud893). Udacity
 
 ### Maths
 
