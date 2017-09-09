@@ -1,6 +1,7 @@
 ### Books
 * Structure and Interpretation of Computer Programs
 * Tools for Thoughts
+* Life in code. A Personal History of Technology. Ellen Ullman
 * [AI: Deep learning](http://www.deeplearningbook.org/). MIT Press Book
 * [Neuronal Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)
 * [Notes on Artificial Intelligence](http://frnsys.com/ai_notes/)
