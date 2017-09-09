@@ -27,6 +27,7 @@
 
 #### Visualization
 * [Perceptual Edge](http://www.perceptualedge.com/library.php). Stephen Few Articles
+* [Data Visualization: Visualization Types](http://guides.library.duke.edu/datavis/vis_types)
 * [Gestalt Principles for Data Visualization](http://emeeks.github.io/gestaltdataviz/section1.html)
 ##### Maps
 * [Mapschool](http://mapschool.io/). A free introduction to geo
