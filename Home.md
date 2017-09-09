@@ -5,5 +5,5 @@
 * [Tutorials](https://github.com/mi-mina/Programming-Resources/wiki/Tutorials)
 * [APIs](https://github.com/mi-mina/Programming-Resources/wiki/APIs)
 * [People](https://github.com/mi-mina/Programming-Resources/wiki/People)
-* Libraries
+* [Libraries](https://github.com/mi-mina/Programming-Resources/wiki/Libraries)
 
