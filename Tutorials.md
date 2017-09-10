@@ -19,7 +19,7 @@
 * [Week1: Reactjs+D3js expenses app, pt1](https://www.youtube.com/watch?v=A4vNRIgvyH0)
 
 ### SVG
-* [Understanding SVG Coordinate Systems and Transformations (Part 1)](http://www.sarasoueidan.com/blog/svg-coordinate-systems/)
+* [Understanding SVG Coordinate Systems and Transformations (Part 1)](http://www.sarasoueidan.com/blog/svg-coordinate-systems/). Sara Soueidan
 
 ### P5
 * [P5js curriculum](https://github.com/nikfm/p5jsCurriculum)
