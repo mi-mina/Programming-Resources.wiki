@@ -8,8 +8,11 @@
 
 ### D3
 * [Smoothly animate thousand of points with HTML5 canvas and D3](https://bocoup.com/blog/smoothly-animate-thousands-of-points-with-html5-canvas-and-d3)
+
+### D3 + React
 * [Playing with React and D3](https://github.com/freddyrangel/playing-with-react-and-d3)
 * [Integrating D3.js visualizations in a React app](http://nicolashery.com/integrating-d3js-visualizations-in-a-react-app/)
+* [Updated React+D3 #1](https://bl.ocks.org/sxywu/7785064979f1e03865625b083741bf69) [Updated React+D3 #2](https://bl.ocks.org/sxywu/b27228f6e37b45a648c78bc196b0e448/085355fe64b7f4849e9ade1cbbbb3c6bc0d57924). Example by Shirley Wu
 
 ### P5
 * [P5js curriculum](https://github.com/nikfm/p5jsCurriculum)
