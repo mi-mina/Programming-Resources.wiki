@@ -17,6 +17,7 @@
 
 ### P5
 * [P5js curriculum](https://github.com/nikfm/p5jsCurriculum)
+* [The six core features](https://github.com/n1ckfg/SixFeatures) of almost any programming language, demonstrated in: Java (Processing), Python (processing.py), JavaScript (p5.js), C# (Unity), C++ (openFrameworks)
 
 ### WebGL
 * [Beautifully Animate Points with WebGL and regl](https://peterbeshai.com/beautifully-animate-points-with-webgl-and-regl.html)
