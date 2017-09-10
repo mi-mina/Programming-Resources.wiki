@@ -1,7 +1,7 @@
 * [AI, Deep Learning and Machine Learning: A Primer](https://a16z.com/2016/06/10/ai-deep-learning-machines/)
 
 ### Clojure
-* [Lumo](https://www.youtube.com/watch?v=jH1oJiLV7_0). Antonio Monteiro
+* :eyes: [Lumo](https://www.youtube.com/watch?v=jH1oJiLV7_0). Antonio Monteiro
 * [On abstraction](https://www.youtube.com/watch?v=x9pxbnFC4aQ). Zach Tellman
 * [Adventures in Homoiconicity · Franziska Schmidt](https://www.youtube.com/watch?v=CEjDNKdx_gM)
 
