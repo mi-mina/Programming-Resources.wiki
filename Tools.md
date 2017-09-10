@@ -8,3 +8,5 @@
 ### Colors
 * [Colour Lovers](http://www.colourlovers.com/)
 * [Color Brewer](http://colorbrewer2.org/)
+
+* [Free vectors, photos and PSDs](http://www.freepik.com/)
