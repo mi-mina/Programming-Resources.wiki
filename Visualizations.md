@@ -1,3 +1,5 @@
+* [Data Viz Project](http://datavizproject.com/). Catalog of relevant data visualizations with examples.
+
 ### Blogs
 * [Explorables](http://explorabl.es/)
 * [Flowing Data](http://flowingdata.com/)
