@@ -14,4 +14,7 @@
 ### P5
 * [P5js curriculum](https://github.com/nikfm/p5jsCurriculum)
 
+### WebGL
+* [Beautifully Animate Points with WebGL and regl](https://peterbeshai.com/beautifully-animate-points-with-webgl-and-regl.html)
+
 
