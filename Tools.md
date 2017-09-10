@@ -9,4 +9,5 @@
 * [Colour Lovers](http://www.colourlovers.com/)
 * [Color Brewer](http://colorbrewer2.org/)
 
+### Image
 * [Free vectors, photos and PSDs](http://www.freepik.com/)
