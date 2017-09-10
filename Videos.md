@@ -6,5 +6,5 @@
 * [Adventures in Homoiconicity · Franziska Schmidt](https://www.youtube.com/watch?v=CEjDNKdx_gM)
 
 ### Visualization
-* [D3 + React](https://www.youtube.com/watch?v=ladXdJ3KKd4). By Shirley Wu
+* :eyes: [D3 + React](https://www.youtube.com/watch?v=ladXdJ3KKd4). By Shirley Wu
 * [Sarah Drasner: Intricate SVG Animations](https://www.youtube.com/watch?v=wc8ovZZ78SY)
