@@ -35,5 +35,6 @@
 * [Data Visualization: Visualization Types](http://guides.library.duke.edu/datavis/vis_types)
 * [A Tour through the Visualization Zoo](http://queue.acm.org/detail.cfm?id=1805128)
 * [Gestalt Principles for Data Visualization](http://emeeks.github.io/gestaltdataviz/section1.html)
+* [How to Use t-SNE Effectively](https://distill.pub/2016/misread-tsne/). For high-dimensional data
 ##### Maps
 * [Mapschool](http://mapschool.io/). A free introduction to geo
