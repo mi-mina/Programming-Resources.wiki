@@ -5,3 +5,5 @@
 * [John Grimwade](http://johngrimwade.com/). Information Graphics
 * [Jan Willem Tulp](http://tulpinteractive.com/). Data visualizations
 * [Gregor Aisch](https://driven-by-data.net/). The New York Times
+* []()
+* [Shirley Wu](https://github.com/sxywu)
