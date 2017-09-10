@@ -1,1 +1,2 @@
 * [Dimple](http://dimplejs.org/). An object-oriented API for business analytics powered by d3.
+* [nivo](http://nivo.rocks/#/about). nivo provides supercharged React components to easily build dataviz apps, it's built on top of d3.
