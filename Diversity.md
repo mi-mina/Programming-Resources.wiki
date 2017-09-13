@@ -1,0 +1,1 @@
+* [Folks who code](https://github.com/folkswhocode/awesome-diversity)
