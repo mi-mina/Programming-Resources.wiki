@@ -8,5 +8,6 @@
 * [Libraries](https://github.com/mi-mina/Programming-Resources/wiki/Libraries)
 * [Code examples](https://github.com/mi-mina/Programming-Resources/wiki/Code-examples)
 * [Visualizations](https://github.com/mi-mina/Programming-Resources/wiki/Visualizations)
+* [Tinkering](https://github.com/mi-mina/Programming-Resources/wiki/Tinkering)
 * [Diversity](https://github.com/mi-mina/Programming-Resources/wiki/Diversity)
 
