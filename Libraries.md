@@ -1,3 +1,4 @@
 * [Dimple](http://dimplejs.org/). An object-oriented API for business analytics powered by d3.
 * [nivo](http://nivo.rocks/#/about). nivo provides supercharged React components to easily build dataviz apps, it's built on top of d3.
 * [webmidi](https://github.com/cotejp/webmidi). WebMidi.js helps you tame the Web MIDI API. Send and receive MIDI messages with ease. Control instruments with user-friendly functions (playNote, sendPitchBend, etc.). React to MIDI input with simple event listeners (noteon, pitchbend, controlchange, etc.).
+* [Tangiblejs Code Libraries](http://tangiblejs.com/code). A collection of JavaScript code libraries that are of particular interest in a physical computing context.
