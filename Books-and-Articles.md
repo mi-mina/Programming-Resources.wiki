@@ -29,6 +29,7 @@
 * [Writing Modular JavaScript With AMD, CommonJS & ES Harmony](https://addyosmani.com/writing-modular-js/)
 * [ECMAScript 6 modules: the final syntax](http://2ality.com/2014/09/es6-modules-final.html)
 * [JavaScript Module Systems Showdown: CommonJS vs AMD vs ES2015](https://auth0.com/blog/javascript-module-systems-showdown/)
+* [Currying in functional javascript](https://www.sitepoint.com/currying-in-functional-javascript/)
 
 #### Visualization
 * [Perceptual Edge](http://www.perceptualedge.com/library.php). Stephen Few Articles
