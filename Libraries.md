@@ -4,4 +4,4 @@
 * [Tangiblejs Code Libraries](http://tangiblejs.com/code). A collection of JavaScript code libraries that are of particular interest in a physical computing context.
 
 ### Functional JS
-* [Ramda](https://github.com/ramda/ramda)
+* [Ramda](https://github.com/ramda/ramda). A practical functional library for JavaScript programmers
