@@ -33,3 +33,4 @@
 
 ### MIDI
 * [Articles and tutorials about MIDI](https://www.midi.org/articles/about-web-midi)
+* [webmidi tutorial](http://tangiblejs.com/posts/web-midi-music-and-show-control-in-the-browser)
