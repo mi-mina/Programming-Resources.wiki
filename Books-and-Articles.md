@@ -21,6 +21,10 @@
 * [Clean Code Guide](https://github.com/ryanmcdermott/clean-code-javascript)
 * [You might not need JQuery](http://youmightnotneedjquery.com/)
 * [Understanding Express.js](http://evanhahn.com/understanding-express/)
+
+### Functional Javascript
+* [Currying in functional javascript](https://www.sitepoint.com/currying-in-functional-javascript/)
+
 #### Tools/Libraries
 * [A Map To Modern JavaScript Development (2017)](https://hackernoon.com/a-map-to-modern-javascript-development-2017-16d9eb86309c)
 * [Angular vs. React vs. Vue: A 2017 comparison](https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176)
@@ -29,7 +33,6 @@
 * [Writing Modular JavaScript With AMD, CommonJS & ES Harmony](https://addyosmani.com/writing-modular-js/)
 * [ECMAScript 6 modules: the final syntax](http://2ality.com/2014/09/es6-modules-final.html)
 * [JavaScript Module Systems Showdown: CommonJS vs AMD vs ES2015](https://auth0.com/blog/javascript-module-systems-showdown/)
-* [Currying in functional javascript](https://www.sitepoint.com/currying-in-functional-javascript/)
 
 #### Visualization
 * [Perceptual Edge](http://www.perceptualedge.com/library.php). Stephen Few Articles
