@@ -5,3 +5,4 @@
 
 ### Functional JS
 * [Ramda](https://github.com/ramda/ramda). A practical functional library for JavaScript programmers
+* [lodash](https://github.com/lodash/lodash)
