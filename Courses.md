@@ -7,6 +7,9 @@
 * [Client-Server Communication](https://www.udacity.com/course/client-server-communication--ud897). Udacity
 * [Responsive Web Design Fundamentals](https://www.udacity.com/course/responsive-web-design-fundamentals--ud893). Udacity
 
+### CSS
+* [CSS Grid](https://scrimba.com/g/gR8PTE)
+
 ### SASS
 * [Learn Sass](https://www.codecademy.com/learn/learn-sass). Codeacademy
 
