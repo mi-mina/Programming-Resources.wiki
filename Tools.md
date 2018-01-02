@@ -1,3 +1,4 @@
+* [JavaScript Array Explorer](https://sdras.github.io/array-explorer/)
 * [Regular expressions generator](http://fent.github.io/randexp.js/)
 * [Javascript Equality Table](http://dorey.github.io/JavaScript-Equality-Table/)
 * [Page speed](https://developers.google.com/speed/pagespeed/insights/)
