@@ -31,6 +31,7 @@
 ### CSS
 * [How to combine Flexbox and CSS grids for efficient layouts](https://getflywheel.com/layout/combine-flexbox-and-css-grids-for-layouts-how-to/)
 * [Flexbox](https://scrimba.com/g/gflexbox)
+* [Grid](https://scrimba.com/g/gR8PTE)
 
 ### MIDI
 * [Articles and tutorials about MIDI](https://www.midi.org/articles/about-web-midi)
